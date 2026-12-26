@@ -1,0 +1,27 @@
+{
+  "name": "マークヨミ｜自作マークシートの採点",
+  "short_name": "マークヨミ",
+  "description": "自作のマークシートを印刷し、答案をスマホやタブレットのカメラ、写真で読み取って自動で採点。丸つけずみの答案の印刷、正答率、選んだ答えの割合、識別力も。写した画像は保存も送信もしません。",
+  "id": "/mark-yomi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e8ebed",
+  "theme_color": "#e8ebed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
